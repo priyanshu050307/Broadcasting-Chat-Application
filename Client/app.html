@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gen Z Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Gen Z Chat</h2>
+        </div>
+        <div class="chat-display" id="chat-display"></div>
+        <div class="input-container">
+            <input type="text" id="msg-entry" class="msg-entry" placeholder="Type a message...">
+            <button id="emoji-button" class="emoji-button">😊</button>
+            <button id="send-button" class="send-button">Send</button>
+        </div>
+    </div>
+
+    <!-- Emoji Popup -->
+    <div id="emoji-popup" class="emoji-popup">
+        <div class="emoji-container">
+            <!-- Emojis will be populated here dynamically -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
